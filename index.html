@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaVision - Netwerkstatus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>NovaVision</h1>
+        <p>Status van het schoolnetwerk</p>
+    </header>
+
+    <nav>
+        <a href="#status">Status</a>
+        <a href="#storingen">Storingen</a>
+        <a href="#hardware">Hardware</a>
+        <a href="#melden">Storing melden</a>
+    </nav>
+
+    <main>
+
+        <section id="status">
+            <h2>Overzicht van de diensten</h2>
+            <p>Hieronder kun je zien hoe het met de diensten gaat.</p>
+
+            <div class="diensten">
+                <article class="dienst">
+                    <h3>WiFi-netwerk</h3>
+                    <p class="online">Online</p>
+                </article>
+
+                <article class="dienst">
+                    <h3>Studentenportaal</h3>
+                    <p class="online">Online</p>
+                </article>
+
+                <article class="dienst">
+                    <h3>Microsoft Teams</h3>
+                    <p class="onderhoud">Vertraging</p>
+                </article>
+
+                <article class="dienst">
+                    <h3>Cloudopslag</h3>
+                    <p class="online">Online</p>
+                </article>
+
+                <article class="dienst">
+                    <h3>VPN-verbinding</h3>
+                    <p class="offline">Offline</p>
+                </article>
+
+                <article class="dienst">
+                    <h3>Printservice</h3>
+                    <p class="online">Online</p>
+                </article>
+
+                <article class="dienst">
+                    <h3>Digitale toetsen</h3>
+                    <p class="online">Online</p>
+                </article>
+
+                <article class="dienst">
+                    <h3>Hoofdwebsite</h3>
+                    <p class="online">Online</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="storingen">
+            <h2>Incidenten en systeemlogs</h2>
+
+            <h3>Storing oplossen</h3>
+            <ol>
+                <li>De foutmeldingen bekijken.</li>
+                <li>Onderzoeken waar het probleem zit.</li>
+                <li>De verbinding controleren.</li>
+                <li>Controleren of alles weer werkt.</li>
+            </ol>
+
+            <h3>Recente gebeurtenissen</h3>
+            <ul class="logs">
+                <li>[10:15] WiFi-netwerk: Alles werkt goed.</li>
+                <li>[10:20] Teams: Vertraging ontdekt.</li>
+                <li>[10:25] VPN: Verbinding werkt niet.</li>
+                <li>[10:30] Cloudopslag: Verbinding gecontroleerd.</li>
+                <li>[10:35] Printservice: Alles werkt goed.</li>
+            </ul>
+        </section>
+
+        <section id="hardware">
+            <h2>Hardware en netwerk</h2>
+            <p>Dit zijn apparaten die gebruikt worden voor het netwerk.</p>
+
+            <div class="hardware">
+                <article class="server-card">
+                    <img src="fotoS/server.jpg" alt="Serverruimte">
+                    <h3>Servers</h3>
+                    <p>Servers bewaren gegevens en zorgen dat diensten werken.</p>
+                </article>
+
+                <article class="server-card">
+                    <img src="fotoS/switch.jpg" alt="Netwerkapparatuur">
+                    <h3>Netwerkapparatuur</h3>
+                    <p>Deze apparatuur zorgt voor verbinding tussen computers.</p>
+                </article>
+
+                <article class="server-card">
+                    <img src="fotoS/moederbord.jpg" alt="Computeronderdelen">
+                    <h3>Computeronderdelen</h3>
+                    <p>Onderdelen die gebruikt worden in computers en systemen.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="melden">
+            <h2>Meld een storing</h2>
+            <p>Werkt iets niet? Vul hieronder het formulier in.</p>
+
+            <form>
+                <label for="email">E-mailadres:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="probleem">Wat is het probleem?</label>
+                <textarea id="probleem" name="probleem" rows="5" required></textarea>
+
+                <button type="submit" class="btn-primary">Verzenden</button>
+                <button type="reset" class="btn-secondary">Wissen</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>NovaVision - Statuspagina schoolnetwerk</p>
+    </footer>
+
+</body>
+</html>
